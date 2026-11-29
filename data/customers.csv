@@ -1,0 +1,201 @@
+customer_id,signup_date,segment,country,acquisition_channel,activated,activation_date
+C0001,2025-02-02,SMB,Kenya,Paid Search,0,
+C0002,2025-03-03,Enterprise,India,Organic,1,2025-03-05
+C0003,2025-04-04,SMB,India,Organic,0,
+C0004,2025-05-05,Enterprise,UAE,Organic,1,2025-05-07
+C0005,2025-06-06,Enterprise,UAE,Partner,1,2025-06-08
+C0006,2025-07-07,Enterprise,Kenya,Organic,1,2025-07-09
+C0007,2025-08-08,SMB,Nigeria,Referral,0,
+C0008,2025-09-09,SMB,Kenya,Organic,1,2025-09-11
+C0009,2025-10-10,SMB,Kenya,Referral,1,2025-10-12
+C0010,2025-11-11,SMB,Nigeria,Organic,0,
+C0011,2025-12-12,Mid-Market,India,Referral,0,
+C0012,2025-01-13,Enterprise,Kenya,Paid Search,0,
+C0013,2025-02-14,SMB,United Kingdom,Referral,0,
+C0014,2025-03-15,SMB,India,Partner,0,
+C0015,2025-04-16,Enterprise,Kenya,Paid Search,1,2025-04-18
+C0016,2025-05-17,SMB,Kenya,Organic,1,2025-05-19
+C0017,2025-06-18,SMB,UAE,Paid Search,0,
+C0018,2025-07-19,Mid-Market,Kenya,Paid Search,1,2025-07-21
+C0019,2025-08-20,SMB,United Kingdom,Organic,0,
+C0020,2025-09-21,Mid-Market,Kenya,Organic,0,
+C0021,2025-10-22,Enterprise,Kenya,Paid Search,1,2025-10-24
+C0022,2025-11-23,Mid-Market,Nigeria,Paid Search,0,
+C0023,2025-12-24,SMB,UAE,Referral,1,2025-12-26
+C0024,2025-01-25,Mid-Market,UAE,Partner,0,
+C0025,2025-02-26,SMB,UAE,Partner,1,2025-02-28
+C0026,2025-03-27,SMB,India,Paid Search,1,2025-03-28
+C0027,2025-04-01,Enterprise,Nigeria,Organic,0,
+C0028,2025-05-02,Enterprise,Nigeria,Referral,1,2025-05-04
+C0029,2025-06-03,SMB,India,Referral,0,
+C0030,2025-07-04,Mid-Market,India,Referral,0,
+C0031,2025-08-05,Mid-Market,India,Referral,1,2025-08-07
+C0032,2025-09-06,SMB,UAE,Organic,0,
+C0033,2025-10-07,Mid-Market,UAE,Paid Search,0,
+C0034,2025-11-08,SMB,UAE,Organic,1,2025-11-10
+C0035,2025-12-09,Mid-Market,India,Organic,0,
+C0036,2025-01-10,Mid-Market,United Kingdom,Organic,0,
+C0037,2025-02-11,Enterprise,India,Organic,1,2025-02-13
+C0038,2025-03-12,SMB,UAE,Paid Search,0,
+C0039,2025-04-13,Mid-Market,UAE,Paid Search,1,2025-04-15
+C0040,2025-05-14,Enterprise,Nigeria,Paid Search,1,2025-05-16
+C0041,2025-06-15,Enterprise,United Kingdom,Referral,0,
+C0042,2025-07-16,Enterprise,Kenya,Partner,1,2025-07-18
+C0043,2025-08-17,Mid-Market,India,Paid Search,0,
+C0044,2025-09-18,Mid-Market,India,Paid Search,1,2025-09-20
+C0045,2025-10-19,SMB,India,Organic,0,
+C0046,2025-11-20,SMB,Kenya,Organic,1,2025-11-22
+C0047,2025-12-21,Mid-Market,Nigeria,Paid Search,1,2025-12-23
+C0048,2025-01-22,Enterprise,UAE,Partner,1,2025-01-24
+C0049,2025-02-23,Mid-Market,Nigeria,Paid Search,1,2025-02-25
+C0050,2025-03-24,Enterprise,Nigeria,Referral,1,2025-03-26
+C0051,2025-04-25,Mid-Market,India,Organic,1,2025-04-27
+C0052,2025-05-26,Enterprise,Kenya,Organic,1,2025-05-28
+C0053,2025-06-27,SMB,UAE,Partner,1,2025-06-28
+C0054,2025-07-01,SMB,Kenya,Partner,1,2025-07-03
+C0055,2025-08-02,SMB,Nigeria,Organic,1,2025-08-04
+C0056,2025-09-03,Enterprise,India,Organic,1,2025-09-05
+C0057,2025-10-04,SMB,United Kingdom,Partner,0,
+C0058,2025-11-05,SMB,Nigeria,Organic,1,2025-11-07
+C0059,2025-12-06,SMB,Nigeria,Referral,1,2025-12-08
+C0060,2025-01-07,Mid-Market,Kenya,Partner,0,
+C0061,2025-02-08,Enterprise,UAE,Partner,0,
+C0062,2025-03-09,Mid-Market,United Kingdom,Organic,1,2025-03-11
+C0063,2025-04-10,Enterprise,India,Referral,1,2025-04-12
+C0064,2025-05-11,Enterprise,Nigeria,Paid Search,1,2025-05-13
+C0065,2025-06-12,Enterprise,India,Paid Search,1,2025-06-14
+C0066,2025-07-13,SMB,United Kingdom,Partner,1,2025-07-15
+C0067,2025-08-14,Enterprise,United Kingdom,Organic,1,2025-08-16
+C0068,2025-09-15,Mid-Market,UAE,Referral,0,
+C0069,2025-10-16,SMB,Kenya,Paid Search,0,
+C0070,2025-11-17,SMB,Kenya,Partner,1,2025-11-19
+C0071,2025-12-18,SMB,India,Partner,1,2025-12-20
+C0072,2025-01-19,Enterprise,India,Organic,0,
+C0073,2025-02-20,Enterprise,Kenya,Paid Search,1,2025-02-22
+C0074,2025-03-21,SMB,United Kingdom,Referral,0,
+C0075,2025-04-22,Mid-Market,UAE,Referral,1,2025-04-24
+C0076,2025-05-23,Enterprise,UAE,Organic,0,
+C0077,2025-06-24,Enterprise,Kenya,Organic,0,
+C0078,2025-07-25,SMB,Kenya,Organic,0,
+C0079,2025-08-26,Enterprise,UAE,Paid Search,0,
+C0080,2025-09-27,Enterprise,United Kingdom,Referral,1,2025-09-28
+C0081,2025-10-01,Enterprise,Kenya,Partner,1,2025-10-03
+C0082,2025-11-02,SMB,India,Partner,1,2025-11-04
+C0083,2025-12-03,SMB,India,Referral,0,
+C0084,2025-01-04,Enterprise,Kenya,Paid Search,0,
+C0085,2025-02-05,Enterprise,Nigeria,Organic,0,
+C0086,2025-03-06,Enterprise,United Kingdom,Organic,1,2025-03-08
+C0087,2025-04-07,Enterprise,UAE,Paid Search,0,
+C0088,2025-05-08,SMB,Kenya,Referral,1,2025-05-10
+C0089,2025-06-09,SMB,Kenya,Paid Search,0,
+C0090,2025-07-10,Enterprise,India,Referral,0,
+C0091,2025-08-11,Mid-Market,UAE,Paid Search,0,
+C0092,2025-09-12,SMB,United Kingdom,Paid Search,0,
+C0093,2025-10-13,SMB,United Kingdom,Referral,0,
+C0094,2025-11-14,Mid-Market,United Kingdom,Referral,0,
+C0095,2025-12-15,Enterprise,India,Partner,1,2025-12-17
+C0096,2025-01-16,Mid-Market,United Kingdom,Paid Search,0,
+C0097,2025-02-17,Mid-Market,Kenya,Referral,0,
+C0098,2025-03-18,SMB,United Kingdom,Organic,0,
+C0099,2025-04-19,Mid-Market,Kenya,Referral,0,
+C0100,2025-05-20,Mid-Market,Kenya,Partner,0,
+C0101,2025-06-21,Enterprise,Kenya,Organic,0,
+C0102,2025-07-22,Mid-Market,United Kingdom,Referral,1,2025-07-24
+C0103,2025-08-23,Enterprise,Nigeria,Referral,1,2025-08-25
+C0104,2025-09-24,Mid-Market,Nigeria,Organic,0,
+C0105,2025-10-25,Enterprise,United Kingdom,Referral,1,2025-10-27
+C0106,2025-11-26,Mid-Market,India,Paid Search,1,2025-11-28
+C0107,2025-12-27,SMB,Kenya,Referral,1,2025-12-28
+C0108,2025-01-01,SMB,Kenya,Referral,0,
+C0109,2025-02-02,Mid-Market,Nigeria,Referral,0,
+C0110,2025-03-03,SMB,Nigeria,Partner,1,2025-03-05
+C0111,2025-04-04,SMB,UAE,Referral,0,
+C0112,2025-05-05,SMB,Kenya,Referral,1,2025-05-07
+C0113,2025-06-06,Enterprise,UAE,Referral,1,2025-06-08
+C0114,2025-07-07,Mid-Market,United Kingdom,Partner,1,2025-07-09
+C0115,2025-08-08,Enterprise,United Kingdom,Organic,0,
+C0116,2025-09-09,Enterprise,UAE,Referral,1,2025-09-11
+C0117,2025-10-10,SMB,Kenya,Paid Search,1,2025-10-12
+C0118,2025-11-11,SMB,India,Organic,0,
+C0119,2025-12-12,Mid-Market,UAE,Organic,1,2025-12-14
+C0120,2025-01-13,Enterprise,UAE,Paid Search,1,2025-01-15
+C0121,2025-02-14,Mid-Market,Nigeria,Partner,0,
+C0122,2025-03-15,Enterprise,India,Organic,1,2025-03-17
+C0123,2025-04-16,SMB,United Kingdom,Partner,0,
+C0124,2025-05-17,SMB,India,Partner,1,2025-05-19
+C0125,2025-06-18,Mid-Market,UAE,Referral,1,2025-06-20
+C0126,2025-07-19,Mid-Market,UAE,Partner,0,
+C0127,2025-08-20,Enterprise,Nigeria,Paid Search,0,
+C0128,2025-09-21,Mid-Market,Nigeria,Referral,0,
+C0129,2025-10-22,Enterprise,Kenya,Partner,0,
+C0130,2025-11-23,Mid-Market,Nigeria,Organic,0,
+C0131,2025-12-24,SMB,Kenya,Referral,0,
+C0132,2025-01-25,Enterprise,India,Paid Search,1,2025-01-27
+C0133,2025-02-26,Mid-Market,United Kingdom,Paid Search,1,2025-02-28
+C0134,2025-03-27,Mid-Market,Kenya,Partner,1,2025-03-28
+C0135,2025-04-01,SMB,Nigeria,Partner,1,2025-04-03
+C0136,2025-05-02,Enterprise,India,Partner,0,
+C0137,2025-06-03,Mid-Market,Kenya,Partner,1,2025-06-05
+C0138,2025-07-04,Mid-Market,UAE,Paid Search,0,
+C0139,2025-08-05,Mid-Market,Nigeria,Partner,1,2025-08-07
+C0140,2025-09-06,Mid-Market,Nigeria,Paid Search,1,2025-09-08
+C0141,2025-10-07,SMB,UAE,Organic,0,
+C0142,2025-11-08,Enterprise,UAE,Organic,0,
+C0143,2025-12-09,Mid-Market,United Kingdom,Partner,1,2025-12-11
+C0144,2025-01-10,Mid-Market,Nigeria,Referral,1,2025-01-12
+C0145,2025-02-11,Mid-Market,Kenya,Partner,1,2025-02-13
+C0146,2025-03-12,Mid-Market,Kenya,Organic,1,2025-03-14
+C0147,2025-04-13,Enterprise,UAE,Organic,1,2025-04-15
+C0148,2025-05-14,Mid-Market,United Kingdom,Organic,0,
+C0149,2025-06-15,Enterprise,India,Organic,0,
+C0150,2025-07-16,SMB,India,Paid Search,0,
+C0151,2025-08-17,Mid-Market,India,Paid Search,1,2025-08-19
+C0152,2025-09-18,Mid-Market,Kenya,Paid Search,1,2025-09-20
+C0153,2025-10-19,Enterprise,India,Paid Search,0,
+C0154,2025-11-20,SMB,UAE,Organic,0,
+C0155,2025-12-21,Enterprise,Nigeria,Partner,0,
+C0156,2025-01-22,SMB,India,Paid Search,0,
+C0157,2025-02-23,Mid-Market,UAE,Organic,1,2025-02-25
+C0158,2025-03-24,Enterprise,India,Referral,0,
+C0159,2025-04-25,Enterprise,Kenya,Organic,1,2025-04-27
+C0160,2025-05-26,Mid-Market,India,Partner,1,2025-05-28
+C0161,2025-06-27,SMB,Nigeria,Referral,0,
+C0162,2025-07-01,Mid-Market,United Kingdom,Partner,0,
+C0163,2025-08-02,Enterprise,Kenya,Partner,1,2025-08-04
+C0164,2025-09-03,Enterprise,UAE,Referral,1,2025-09-05
+C0165,2025-10-04,SMB,India,Referral,1,2025-10-06
+C0166,2025-11-05,SMB,Nigeria,Partner,0,
+C0167,2025-12-06,Mid-Market,Kenya,Paid Search,1,2025-12-08
+C0168,2025-01-07,Mid-Market,Kenya,Referral,1,2025-01-09
+C0169,2025-02-08,Enterprise,Kenya,Organic,1,2025-02-10
+C0170,2025-03-09,SMB,India,Paid Search,1,2025-03-11
+C0171,2025-04-10,Mid-Market,UAE,Paid Search,0,
+C0172,2025-05-11,Enterprise,Nigeria,Partner,0,
+C0173,2025-06-12,SMB,Kenya,Paid Search,0,
+C0174,2025-07-13,SMB,Kenya,Referral,1,2025-07-15
+C0175,2025-08-14,Enterprise,Kenya,Partner,1,2025-08-16
+C0176,2025-09-15,Enterprise,Kenya,Referral,0,
+C0177,2025-10-16,Mid-Market,Kenya,Referral,0,
+C0178,2025-11-17,Enterprise,United Kingdom,Referral,1,2025-11-19
+C0179,2025-12-18,Enterprise,United Kingdom,Paid Search,1,2025-12-20
+C0180,2025-01-19,Mid-Market,Kenya,Referral,1,2025-01-21
+C0181,2025-02-20,SMB,Kenya,Paid Search,0,
+C0182,2025-03-21,Mid-Market,India,Paid Search,1,2025-03-23
+C0183,2025-04-22,SMB,UAE,Referral,1,2025-04-24
+C0184,2025-05-23,SMB,Nigeria,Organic,0,
+C0185,2025-06-24,Enterprise,Kenya,Partner,0,
+C0186,2025-07-25,Mid-Market,United Kingdom,Organic,1,2025-07-27
+C0187,2025-08-26,Mid-Market,India,Organic,1,2025-08-28
+C0188,2025-09-27,SMB,UAE,Organic,1,2025-09-28
+C0189,2025-10-01,Enterprise,Kenya,Organic,1,2025-10-03
+C0190,2025-11-02,SMB,UAE,Partner,0,
+C0191,2025-12-03,Enterprise,United Kingdom,Partner,0,
+C0192,2025-01-04,Mid-Market,Kenya,Partner,1,2025-01-06
+C0193,2025-02-05,Enterprise,India,Organic,1,2025-02-07
+C0194,2025-03-06,SMB,United Kingdom,Referral,0,
+C0195,2025-04-07,SMB,United Kingdom,Paid Search,0,
+C0196,2025-05-08,SMB,India,Partner,1,2025-05-10
+C0197,2025-06-09,Enterprise,Nigeria,Referral,1,2025-06-11
+C0198,2025-07-10,Mid-Market,Kenya,Partner,1,2025-07-12
+C0199,2025-08-11,SMB,Kenya,Paid Search,1,2025-08-13
+C0200,2025-09-12,Enterprise,United Kingdom,Paid Search,1,2025-09-14
